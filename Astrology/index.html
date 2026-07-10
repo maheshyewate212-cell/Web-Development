@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Astrology Insights</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .form-container {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 350px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #6a11cb;
+    }
+
+    label {
+      font-weight: 600;
+      color: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 15px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: border-color 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #2575fc;
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Astrology Insights</h2>
+    <form id="astroForm">
+      <label for="fname">First Name</label><br>
+      <input type="text" id="fname" name="fname" required><br>
+
+      <label for="lname">Last Name</label><br>
+      <input type="text" id="lname" name="lname" required><br>
+
+      <label for="day">Day of Birth</label><br>
+      <input type="number" id="day" name="day" min="1" max="31" required><br>
+
+      <label for="month">Month</label><br>
+     <input type="number" name="month" id="month" min="1" max="12" required><br>
+
+      <label for="year">Year of Birth</label><br>
+      <input type="number" id="year" name="year" min="1900" max="2100" required><br>
+
+      <button type="submit">Get Insights</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+</body>
+
+<script src="./script.js"></script>
+</html>
